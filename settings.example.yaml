@@ -1,0 +1,6 @@
+home_address: "YOUR ADDRESS"
+home_airport: "ORD"
+buffer_hours_domestic: 2.5
+buffer_hours_international: 3.5
+delay_alert_minutes: 20
+alert_method: "push"   # push or text
